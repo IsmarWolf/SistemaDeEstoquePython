@@ -75,3 +75,7 @@ requests
 
 ## 💡 Observação
 Pra seguir esse "tutorial" todos os comandos devem ser executados pelo **PowerShell integrado do VS Code**, dentro da pasta do projeto.
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
